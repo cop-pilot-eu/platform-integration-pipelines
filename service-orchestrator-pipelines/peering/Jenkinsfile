@@ -310,7 +310,8 @@ EXCLUDE_NAMES = {
     "Install executor",
     "Fiware History",
     "Calculator_Service_Harbor",
-    "Calculator_Service"
+    "Calculator_Service",
+    "Test de Jaime"
 }
 
 EXCLUDE_TYPES = {
