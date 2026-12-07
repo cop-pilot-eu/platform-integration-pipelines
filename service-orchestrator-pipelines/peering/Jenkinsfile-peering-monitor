@@ -129,7 +129,7 @@ EXPECTED_PEERS = {
     "openslice-cl2-upv":    ["mcreagu@iteam.upv.es"],
     "openslice-cl2-port":   ["jmhigon@fundacion.valenciaport.com"],
     "openslice-cl3a-ilink": ["vdouvris@ilink.gr", "rozis@ilink.gr"],
-    "openslice-cl3a-aua":   ["thkyriakidis@agroapps.gr"],
+    "openslice-cl3a-aua":   ["thkyriakidis@agroapps.gr", "akoulialis@agroapps.gr"],
     "openslice-cl3a-aga":   ["thkyriakidis@agroapps.gr", "akoulialis@agroapps.gr"],
     "openslice-cl3e-pnet":  ["ktrantzas@ece.upatras.gr"],
     "openslice-cl3e-bpo":   ["brodimas@enakronic.eu"],
